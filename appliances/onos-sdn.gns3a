@@ -1,0 +1,24 @@
+{
+    "appliance_id": "85a9062d-c0af-467b-8c07-4672cbc23723",
+    "name": "ONOS Controller",
+    "category": "guest",
+    "description": "Contrôleur SDN ONOS 2.7, préparé pour les travaux pratiques du cours de Réseaux informatiques 1.",
+    "vendor_name": "ONOS",
+    "vendor_url": "https://opennetworking.org/onos/",
+    "documentation_url": "https://wiki.onosproject.org",
+    "product_name": "ONOS SDN",
+    "product_url": "https://opennetworking.org/onos/",
+    "registry_version": 4,
+    "status": "stable",
+    "maintainer": "Ortega Kabwe Mulunda",
+    "maintainer_email": "okm.kabweortega.dev@gmail.com",
+    "usage": "Double-cliquez sur ONOS pour ouvrir son interface web. Utilisateur : onos. Mot de passe : rocks. Attendez environ une minute après le démarrage.",
+    "docker": {
+        "adapters": 1,
+        "image": "okmdev/sdn-onos:2.7.1",
+        "environment": "ONOS_APPS=drivers,openflow,gui2",
+        "console_type": "http",
+        "console_http_port": 8080,
+        "console_http_path": "/onos/ui"
+    }
+}
