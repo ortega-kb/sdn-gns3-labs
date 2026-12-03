@@ -1,4 +1,4 @@
-# Travaux pratiques SDN avec GNS3 et ONOS
+# Lab SDN avec GNS3 et ONOS
 
 > À rédiger.
 
