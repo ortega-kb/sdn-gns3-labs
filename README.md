@@ -1,7 +1,5 @@
 # Lab SDN avec GNS3 et ONOS
 
-> À rédiger.
-
 1. [Installation](00-installation/README.md) (à faire à la maison)
 2. [Topologie](01-topology/README.md)
 3. [Lab 1 : sans contrôleur](labs/lab1-without-controller/README.md)
